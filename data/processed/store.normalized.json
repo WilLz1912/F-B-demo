@@ -1,0 +1,225 @@
+{
+  "store": {
+    "name": "The Brew House",
+    "city": "Ha Noi",
+    "address": "28 Nguyen Huu Huan, Hoan Kiem, Ha Noi",
+    "opening_hours": {
+      "weekdays": "07:30 - 22:00",
+      "weekends": "08:00 - 22:30"
+    },
+    "wifi": {
+      "available": true,
+      "network_name": "TheBrewHouse_Guest",
+      "password_note": "Nhan vien se cung cap mat khau tai quan neu can.",
+      "workspace_friendly": true,
+      "power_outlets": "Co o mot so ban dai va khu ngoi sat tuong."
+    },
+    "workspace_notes": [
+      "Khong gian yen tinh hon vao buoi sang va dau gio chieu.",
+      "Phu hop hop nho 2-4 nguoi hoac ngoi lam viec ca nhan.",
+      "Quan co nhac nen nhe, khong phai mo hinh coworking chuyen dung."
+    ]
+  },
+  "menu_items": [
+    {
+      "id": "drip_arabica",
+      "name": "Drip Arabica",
+      "category": "coffee",
+      "price_vnd": 55000,
+      "description": "Ca phe Arabica pha tay, huong hoa qua nhe, vi sach va hau vi thanh.",
+      "tags": [
+        "coffee",
+        "it ngot",
+        "lam viec",
+        "hot"
+      ],
+      "suitable_for": [
+        "nguoi thich ca phe den",
+        "nguoi muon it ngot",
+        "ngoi lam viec"
+      ],
+      "bestseller": true
+    },
+    {
+      "id": "salted_caramel_latte",
+      "name": "Salted Caramel Latte",
+      "category": "coffee",
+      "price_vnd": 65000,
+      "description": "Latte beo nhe, huong caramel man ngot can bang, de uong.",
+      "tags": [
+        "coffee",
+        "de uong",
+        "kem sua",
+        "sweet"
+      ],
+      "suitable_for": [
+        "nguoi moi uong ca phe",
+        "nguoi thich vi mem",
+        "hen gap ban be"
+      ],
+      "bestseller": true
+    },
+    {
+      "id": "cold_brew_orange",
+      "name": "Cold Brew Orange",
+      "category": "coffee",
+      "price_vnd": 69000,
+      "description": "Cold brew ket hop cam tuoi, chua ngot nhe, mat lanh de uong.",
+      "tags": [
+        "coffee",
+        "lanh",
+        "thanh mat",
+        "signature"
+      ],
+      "suitable_for": [
+        "nguoi muon mon moi la",
+        "ngay nong",
+        "thich vi thanh"
+      ],
+      "bestseller": true
+    },
+    {
+      "id": "matcha_oat_latte",
+      "name": "Matcha Oat Latte",
+      "category": "tea",
+      "price_vnd": 68000,
+      "description": "Matcha dam vi ket hop sua yen mach, it ngot va de uong.",
+      "tags": [
+        "khong coffee",
+        "it ngot",
+        "matcha",
+        "oat milk"
+      ],
+      "suitable_for": [
+        "nguoi han che caffeine",
+        "nguoi thich vi xanh",
+        "ngoi lam viec"
+      ],
+      "bestseller": false
+    },
+    {
+      "id": "peach_oolong_tea",
+      "name": "Peach Oolong Tea",
+      "category": "tea",
+      "price_vnd": 52000,
+      "description": "Tra oolong dao thanh nhe, de uong, phu hop buoi chieu.",
+      "tags": [
+        "tra",
+        "thanh",
+        "de uong",
+        "lanh"
+      ],
+      "suitable_for": [
+        "nguoi khong uong ca phe",
+        "thich mon thanh",
+        "di cung ban"
+      ],
+      "bestseller": false
+    },
+    {
+      "id": "butter_croissant",
+      "name": "Butter Croissant",
+      "category": "food",
+      "price_vnd": 39000,
+      "description": "Banh suung bo gion nhe, hop voi ca phe nong.",
+      "tags": [
+        "bakery",
+        "an nhe",
+        "sang"
+      ],
+      "suitable_for": [
+        "an sang nhe",
+        "an kem coffee"
+      ],
+      "bestseller": true
+    },
+    {
+      "id": "smoked_chicken_sandwich",
+      "name": "Smoked Chicken Sandwich",
+      "category": "food",
+      "price_vnd": 85000,
+      "description": "Sandwich ga xong khoi, rau tuoi va sot nha lam.",
+      "tags": [
+        "food",
+        "an trua",
+        "no bung"
+      ],
+      "suitable_for": [
+        "an trua gon",
+        "ngoi lau"
+      ],
+      "bestseller": false
+    }
+  ],
+  "policies": {
+    "reservation": {
+      "summary": "Quan nhan dat ban cho nhom tu 2 den 8 nguoi.",
+      "available": true,
+      "details": [
+        "Nen dat truoc it nhat 2 gio vao cuoi tuan.",
+        "Giu ban toi da 15 phut sau gio hen.",
+        "Dat ban qua hotline hoac fanpage."
+      ],
+      "methods": []
+    },
+    "delivery": {
+      "summary": "Quan co giao hang qua app doi tac va nhan don mang di tai quan.",
+      "available": true,
+      "details": [
+        "Thoi gian chuan bi don thuong tu 10 den 20 phut.",
+        "Menu giao hang co the khac nhe so voi tai quan.",
+        "Phi ship phu thuoc ung dung giao hang."
+      ],
+      "methods": []
+    },
+    "payment": {
+      "summary": "Chap nhan tien mat, chuyen khoan va the ngan hang.",
+      "available": null,
+      "details": [],
+      "methods": [
+        "Tien mat",
+        "Chuyen khoan",
+        "The ATM",
+        "Visa/Mastercard",
+        "Vi dien tu"
+      ]
+    },
+    "refund": {
+      "summary": "Quan ho tro doi mon hoac hoan tien khi co loi tu phia quan.",
+      "available": null,
+      "details": [
+        "Khach nen thong bao ngay tai quay hoac trong thoi gian som nhat neu dat giao hang.",
+        "Ap dung cho truong hop lam sai mon, thieu mon hoac do uong khong dat chat luong.",
+        "Quan uu tien lam lai mon, doi mon hoac hoan tien tuy tinh huong."
+      ],
+      "methods": []
+    }
+  },
+  "faqs": [
+    {
+      "id": "wifi_workspace",
+      "question": "Quan co wifi va phu hop ngoi lam viec khong?",
+      "answer": "Quan co wifi mien phi, co mot so o cam dien va khong gian kha phu hop cho hoc tap, lam viec nhe hoac hop nho."
+    },
+    {
+      "id": "pet_policy",
+      "question": "Quan co cho mang thu cung vao khong?",
+      "answer": "Hien tai quan uu tien khong gian trong nha, nen vui long lien he truoc neu ban muon mang thu cung theo."
+    },
+    {
+      "id": "parking",
+      "question": "Quan co cho gui xe khong?",
+      "answer": "Quan co khu vuc gui xe may gan cua hang, o to vui long lien he truoc de duoc huong dan diem do phu hop."
+    },
+    {
+      "id": "low_sugar",
+      "question": "Co the yeu cau it ngot khong?",
+      "answer": "Khach co the yeu cau giam do ngot voi mot so do uong, dac biet la latte, matcha va tra."
+    },
+    {
+      "id": "remote_work",
+      "question": "Ngoi lam viec lau co duoc khong?",
+      "answer": "Quan chao don khach ngoi lam viec, tuy nhien vao gio dong khach ban nen uu tien giu khong gian chung thoai mai cho moi nguoi."
+    }
+  ]
+}

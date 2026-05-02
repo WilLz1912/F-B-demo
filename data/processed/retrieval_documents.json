@@ -1,0 +1,164 @@
+[
+  {
+    "id": "faq::wifi_workspace",
+    "text": "Cau hoi: Quan co wifi va phu hop ngoi lam viec khong?\nTra loi: Quan co wifi mien phi, co mot so o cam dien va khong gian kha phu hop cho hoc tap, lam viec nhe hoac hop nho.",
+    "metadata": {
+      "kind": "faq",
+      "source_id": "wifi_workspace",
+      "question": "Quan co wifi va phu hop ngoi lam viec khong?"
+    }
+  },
+  {
+    "id": "faq::pet_policy",
+    "text": "Cau hoi: Quan co cho mang thu cung vao khong?\nTra loi: Hien tai quan uu tien khong gian trong nha, nen vui long lien he truoc neu ban muon mang thu cung theo.",
+    "metadata": {
+      "kind": "faq",
+      "source_id": "pet_policy",
+      "question": "Quan co cho mang thu cung vao khong?"
+    }
+  },
+  {
+    "id": "faq::parking",
+    "text": "Cau hoi: Quan co cho gui xe khong?\nTra loi: Quan co khu vuc gui xe may gan cua hang, o to vui long lien he truoc de duoc huong dan diem do phu hop.",
+    "metadata": {
+      "kind": "faq",
+      "source_id": "parking",
+      "question": "Quan co cho gui xe khong?"
+    }
+  },
+  {
+    "id": "faq::low_sugar",
+    "text": "Cau hoi: Co the yeu cau it ngot khong?\nTra loi: Khach co the yeu cau giam do ngot voi mot so do uong, dac biet la latte, matcha va tra.",
+    "metadata": {
+      "kind": "faq",
+      "source_id": "low_sugar",
+      "question": "Co the yeu cau it ngot khong?"
+    }
+  },
+  {
+    "id": "faq::remote_work",
+    "text": "Cau hoi: Ngoi lam viec lau co duoc khong?\nTra loi: Quan chao don khach ngoi lam viec, tuy nhien vao gio dong khach ban nen uu tien giu khong gian chung thoai mai cho moi nguoi.",
+    "metadata": {
+      "kind": "faq",
+      "source_id": "remote_work",
+      "question": "Ngoi lam viec lau co duoc khong?"
+    }
+  },
+  {
+    "id": "menu::drip_arabica",
+    "text": "Mon: Drip Arabica\nDanh muc: coffee\nGia: 55000 VND\nMo ta: Ca phe Arabica pha tay, huong hoa qua nhe, vi sach va hau vi thanh.\nTags: coffee, it ngot, lam viec, hot\nPhu hop: nguoi thich ca phe den, nguoi muon it ngot, ngoi lam viec",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "drip_arabica",
+      "name": "Drip Arabica",
+      "category": "coffee",
+      "bestseller": true
+    }
+  },
+  {
+    "id": "menu::salted_caramel_latte",
+    "text": "Mon: Salted Caramel Latte\nDanh muc: coffee\nGia: 65000 VND\nMo ta: Latte beo nhe, huong caramel man ngot can bang, de uong.\nTags: coffee, de uong, kem sua, sweet\nPhu hop: nguoi moi uong ca phe, nguoi thich vi mem, hen gap ban be",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "salted_caramel_latte",
+      "name": "Salted Caramel Latte",
+      "category": "coffee",
+      "bestseller": true
+    }
+  },
+  {
+    "id": "menu::cold_brew_orange",
+    "text": "Mon: Cold Brew Orange\nDanh muc: coffee\nGia: 69000 VND\nMo ta: Cold brew ket hop cam tuoi, chua ngot nhe, mat lanh de uong.\nTags: coffee, lanh, thanh mat, signature\nPhu hop: nguoi muon mon moi la, ngay nong, thich vi thanh",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "cold_brew_orange",
+      "name": "Cold Brew Orange",
+      "category": "coffee",
+      "bestseller": true
+    }
+  },
+  {
+    "id": "menu::matcha_oat_latte",
+    "text": "Mon: Matcha Oat Latte\nDanh muc: tea\nGia: 68000 VND\nMo ta: Matcha dam vi ket hop sua yen mach, it ngot va de uong.\nTags: khong coffee, it ngot, matcha, oat milk\nPhu hop: nguoi han che caffeine, nguoi thich vi xanh, ngoi lam viec",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "matcha_oat_latte",
+      "name": "Matcha Oat Latte",
+      "category": "tea",
+      "bestseller": false
+    }
+  },
+  {
+    "id": "menu::peach_oolong_tea",
+    "text": "Mon: Peach Oolong Tea\nDanh muc: tea\nGia: 52000 VND\nMo ta: Tra oolong dao thanh nhe, de uong, phu hop buoi chieu.\nTags: tra, thanh, de uong, lanh\nPhu hop: nguoi khong uong ca phe, thich mon thanh, di cung ban",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "peach_oolong_tea",
+      "name": "Peach Oolong Tea",
+      "category": "tea",
+      "bestseller": false
+    }
+  },
+  {
+    "id": "menu::butter_croissant",
+    "text": "Mon: Butter Croissant\nDanh muc: food\nGia: 39000 VND\nMo ta: Banh suung bo gion nhe, hop voi ca phe nong.\nTags: bakery, an nhe, sang\nPhu hop: an sang nhe, an kem coffee",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "butter_croissant",
+      "name": "Butter Croissant",
+      "category": "food",
+      "bestseller": true
+    }
+  },
+  {
+    "id": "menu::smoked_chicken_sandwich",
+    "text": "Mon: Smoked Chicken Sandwich\nDanh muc: food\nGia: 85000 VND\nMo ta: Sandwich ga xong khoi, rau tuoi va sot nha lam.\nTags: food, an trua, no bung\nPhu hop: an trua gon, ngoi lau",
+    "metadata": {
+      "kind": "menu_item",
+      "source_id": "smoked_chicken_sandwich",
+      "name": "Smoked Chicken Sandwich",
+      "category": "food",
+      "bestseller": false
+    }
+  },
+  {
+    "id": "policy::reservation",
+    "text": "Chinh sach reservation: Quan nhan dat ban cho nhom tu 2 den 8 nguoi.\nChi tiet: Nen dat truoc it nhat 2 gio vao cuoi tuan. Giu ban toi da 15 phut sau gio hen. Dat ban qua hotline hoac fanpage.\nMethods:",
+    "metadata": {
+      "kind": "policy",
+      "source_id": "reservation"
+    }
+  },
+  {
+    "id": "policy::delivery",
+    "text": "Chinh sach delivery: Quan co giao hang qua app doi tac va nhan don mang di tai quan.\nChi tiet: Thoi gian chuan bi don thuong tu 10 den 20 phut. Menu giao hang co the khac nhe so voi tai quan. Phi ship phu thuoc ung dung giao hang.\nMethods:",
+    "metadata": {
+      "kind": "policy",
+      "source_id": "delivery"
+    }
+  },
+  {
+    "id": "policy::payment",
+    "text": "Chinh sach payment: Chap nhan tien mat, chuyen khoan va the ngan hang.\nChi tiet: \nMethods: Tien mat, Chuyen khoan, The ATM, Visa/Mastercard, Vi dien tu",
+    "metadata": {
+      "kind": "policy",
+      "source_id": "payment"
+    }
+  },
+  {
+    "id": "policy::refund",
+    "text": "Chinh sach refund: Quan ho tro doi mon hoac hoan tien khi co loi tu phia quan.\nChi tiet: Khach nen thong bao ngay tai quay hoac trong thoi gian som nhat neu dat giao hang. Ap dung cho truong hop lam sai mon, thieu mon hoac do uong khong dat chat luong. Quan uu tien lam lai mon, doi mon hoac hoan tien tuy tinh huong.\nMethods:",
+    "metadata": {
+      "kind": "policy",
+      "source_id": "refund"
+    }
+  },
+  {
+    "id": "store::workspace",
+    "text": "Thong tin quan: The Brew House tai 28 Nguyen Huu Huan, Hoan Kiem, Ha Noi\nGio mo cua: thuong 07:30 - 22:00 | cuoi tuan 08:00 - 22:30\nWifi: TheBrewHouse_Guest\nWorkspace: Khong gian yen tinh hon vao buoi sang va dau gio chieu. Phu hop hop nho 2-4 nguoi hoac ngoi lam viec ca nhan. Quan co nhac nen nhe, khong phai mo hinh coworking chuyen dung.",
+    "metadata": {
+      "kind": "store_info",
+      "source_id": "workspace"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+.pip-target/
+.tmp/
+.vendor/
+node_modules/
+assets/
+storage/chroma/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+build_van_minh_dna_bai8.js
